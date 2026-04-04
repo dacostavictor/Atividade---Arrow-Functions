@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Abastecimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Calculadora de Abastecimento</h1>
+    <div id="texto">
+        <p>Escolha o tipo de combustível</p>
+        <hr>
+        <ul id="lista">
+            <li>Gasolina: <span class="dinheiro">R$ 6.69</span></li>
+            <li>Etanol: <span class="dinheiro">R$ 5.85</span></li>
+            <li>Diesel: <span class="dinheiro">R$ 6.10</span></li>
+        </ul>
+        <hr>
+        <form method="POST" id="formCombustivel">
+            <label for="">Tipo Combustível</label>
+            <select name="combustivel" id="combustivel">
+                <option value="">Escolha uma opção</option>
+                <option value="gasolina">Gasolina</option>
+                <option value="etanol">Etanol</option>
+                <option value="diesel">Diesel</option>
+            </select>
+            <br>
+            <label for="">Quantidade (Litros):</label>
+            <input type="number" id="litros" step="0.1" min="0">
+        </form>
+    </div>
+    <h2>Resultado:</h2>
+    <p id="resultado" class="dinheiro">R$</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
